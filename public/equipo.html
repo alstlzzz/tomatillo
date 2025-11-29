@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equipo</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="page-bg">
+
+  <div class="dynamic-container">
+
+    <h1 id="nombre" class="dynamic-title">Cargando...</h1>
+
+    <div class="equipo-info-card">
+
+      <!-- TABLA -->
+      <table class="equipo-table">
+        <tr><th>Pos</th><td id="pos"></td></tr>
+        <tr><th>JJ</th><td id="jj"></td></tr>
+        <tr><th>JG</th><td id="jg"></td></tr>
+        <tr><th>JE</th><td id="je"></td></tr>
+        <tr><th>JP</th><td id="jp"></td></tr>
+        <tr><th>GF</th><td id="gf"></td></tr>
+        <tr><th>GC</th><td id="gc"></td></tr>
+      </table>
+      <!-- Alineación abajo -->
+<section class="alineacion-abajo">
+    <h2>11 Inicial</h2>
+    <div id="alineacion-lista"></div>
+</section>
+
+<!-- CANCHA -->
+<div id="cancha" class="cancha">
+  <!-- LÍNEAS / ÁREAS (ESTAS NO SE VAN A BORRAR) -->
+  <div class="linea-medio"></div>
+  <div class="circulo-central"></div>
+  <div class="area arriba"></div>
+  <div class="area abajo"></div>
+
+  <!-- Contenedor específico para jugadores (solo aquí escribimos desde JS) -->
+  <div id="jugadores" class="jugadores-container"></div>
+</div>
+
+  <script src="/equipo.js"></script>
+
+</body>
+</html>

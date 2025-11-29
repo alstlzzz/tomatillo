@@ -1,0 +1,224 @@
+/* ============================
+   FONDO Y ESTILO GLOBAL
+============================ */
+
+body.page-bg {
+  background: url("/images/B048696A-09CB-47A7-AABD-B98C9BFA5210.png") no-repeat center center fixed;
+  background-size: cover;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: url("/images/B048696A-09CB-47A7-AABD-B98C9BFA5210.png") no-repeat center center fixed;
+  background-size: cover;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* ============================
+   CONTENEDORES
+============================ */
+
+.dynamic-container,
+.container {
+  background: rgba(0, 0, 0, 0.6);
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+}
+
+.dynamic-title,
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #f7ff00;
+  text-shadow: 2px 2px 6px #000;
+}
+
+/* ============================
+   TABLAS GENERALES
+============================ */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+table thead {
+  background: linear-gradient(90deg, #00b09b, #96c93d);
+  color: #fff;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transition: 0.3s;
+}
+
+/* ============================
+   ENLACES
+============================ */
+
+a {
+  color: white;
+  text-decoration: none;
+}
+a:hover {
+  color: #cccccc;
+  text-decoration: underline;
+}
+
+/* ============================
+   TARJETA DEL EQUIPO
+============================ */
+
+.equipo-info-card {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* ============================
+   TABLA DE ESTADÍSTICAS
+============================ */
+
+.equipo-table {
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 15px;
+  width: 260px;
+}
+
+.equipo-table th {
+  text-align: left;
+  padding: 5px 0;
+  color: #96c93d;
+  font-weight: bold;
+}
+.equipo-table td {
+  padding: 5px 0;
+  color: white;
+}
+
+/* ============================
+   CANCHA DE FÚTBOL
+============================ */
+
+.cancha {
+  position: relative;
+  width: 500px;
+  height: 700px;
+  background: linear-gradient(#1e8a2d, #15661f);
+  border: 3px solid white;
+  border-radius: 20px;
+  box-shadow: inset 0 0 25px rgba(0,0,0,0.6);
+  overflow: hidden;
+}
+
+/* Líneas exteriores */
+.cancha::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  border: 3px solid rgba(255,255,255,0.7);
+  border-radius: 20px;
+}
+
+/* Línea de medio campo */
+.linea-medio {
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background: white;
+  top: 50%;
+  left: 0;
+}
+
+/* Círculo central */
+.circulo-central {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border: 3px solid white;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Áreas */
+.area {
+  position: absolute;
+  width: 200px;
+  height: 150px;
+  border: 3px solid white;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.area.arriba { top: 5px; }
+.area.abajo { bottom: 5px; }
+
+
+/* ============================
+   ALINEACIÓN ABAJO
+============================ */
+
+.alineacion-abajo {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f4f4f4;
+  border-radius: 10px;
+}
+
+.alineacion-abajo h2 {
+  margin-bottom: 10px;
+  color: #111;
+}
+
+#alineacion-lista {
+  color: #000;
+}
+
+#alineacion-lista li {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+/* contenedor interno para jugadores: ocupa el 100% y no afecta las líneas */
+.jugadores-container {
+  position: absolute;
+  inset: 0;
+  pointer-events: none; /* evita que interfieran con clicks si quieres */
+}
+
+/* pero cada jugador sí recibe pointer events */
+.jugador {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  color: white;
+  padding: 5px 8px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 8px;
+  white-space: nowrap;
+  font-size: 12px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.4);
+  pointer-events: auto;
+}
